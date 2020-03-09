@@ -1,3 +1,3 @@
 # Flextris Project Proposal
 
-## Background
+### Background

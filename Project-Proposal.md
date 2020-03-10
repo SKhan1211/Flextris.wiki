@@ -35,7 +35,6 @@ In addition to the entry file, there will be three scripts involved in this proj
 grid.js: this script will handle the logic for creation and mechanics of the grid display as well as rendering it to the DOM
 pieces.js: this script will handle the logic for creation of pieces
 
-
 ### Implementation Timeline
 
 ### Bonus Features
